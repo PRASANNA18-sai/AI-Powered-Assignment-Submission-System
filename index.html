@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>EduSubmit AI</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <div class="logo">
+
+            <div class="logo-icon">
+
+                📘
+
+            </div>
+
+            <h2>EduSubmit AI</h2>
+
+        </div>
+
+        <div class="nav-links">
+
+            <button onclick="showSection('home')">
+                Home
+            </button>
+
+            <button onclick="showSection('auth')">
+                Login
+            </button>
+
+            <button class="start-btn"
+            onclick="showSection('auth')">
+
+                Get Started
+
+            </button>
+
+        </div>
+
+    </nav>
+
+    <!-- HOME -->
+
+    <section id="home"
+    class="section active">
+
+        <div class="hero">
+
+            <div class="hero-left">
+
+                <div class="tag">
+
+                    ✨ AI Powered Evaluation
+
+                </div>
+
+                <h1>
+
+                    Submit Smart, <br>
+                    Learn Better
+
+                </h1>
+
+                <p>
+
+                    Modern assignment submission system with
+                    AI-assisted evaluation, plagiarism
+                    detection, smart deadlines,
+                    analytics dashboard and automated
+                    academic workflow.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-btn"
+                    onclick="showSection('auth')">
+
+                        Get Started →
+
+                    </button>
+
+                    <button class="secondary-btn"
+                    onclick="showSection('auth')">
+
+                        Login
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="hero-right">
+
+                <img src="https://img.freepik.com/free-vector/online-certification-illustration_23-2148575636.jpg"
+                class="hero-image">
+
+            </div>
+
+        </div>
+
+        <!-- FEATURES -->
+
+        <div class="features-section">
+
+            <h1>Powerful Features</h1>
+
+            <p>
+
+                Everything needed for modern
+                assignment management
+
+            </p>
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        📘
+                    </div>
+
+                    <h2>AI Evaluation</h2>
+
+                    <p>
+
+                        AI suggests rough marks based on
+                        assignment quality, structure,
+                        formatting and completion.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon orange">
+                        ⏰
+                    </div>
+
+                    <h2>Deadline Tracking</h2>
+
+                    <p>
+
+                        Automatic late submission detection
+                        with smart deadline management
+                        and reminders.
+
+                    </p>
+
+                </div>
+
+                <div class="feature-card">
+
+                    <div class="feature-icon green">
+                        🛡
+                    </div>
+
+                    <h2>Plagiarism Check</h2>
+
+                    <p>
+
+                        Detect similarity percentage and
+                        notify faculty using smart
+                        indicators.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- STATS -->
+
+        <div class="stats-section">
+
+            <div class="stat-box">
+
+                <h1>500+</h1>
+
+                <p>Active Users</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h1>10K+</h1>
+
+                <p>Submissions</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h1>95%</h1>
+
+                <p>Satisfaction</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h1>99%</h1>
+
+                <p>AI Accuracy</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AUTH -->
+
+    <section id="auth"
+    class="section">
+
+        <div class="auth-container">
+
+            <div class="auth-left">
+
+                <div class="overlay">
+
+                    <div class="big-book">
+                        📘
+                    </div>
+
+                    <h1>Join EduSubmit</h1>
+
+                    <p>
+
+                        Experience the future of
+                        assignment management
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="auth-right">
+
+                <div class="auth-box">
+
+                    <h1>Create Account</h1>
+
+                    <p class="small-text">
+
+                        Sign up to get started
+
+                    </p>
+
+                    <div class="role-buttons">
+
+                        <button>Student</button>
+
+                        <button>Faculty</button>
+
+                        <button>Admin</button>
+
+                    </div>
+
+                    <input type="text"
+                    id="name"
+                    placeholder="Full Name">
+
+                    <input type="email"
+                    id="email"
+                    placeholder="Email">
+
+                    <input type="password"
+                    id="password"
+                    placeholder="Password">
+
+                    <button class="create-btn"
+                    onclick="loginUser()">
+
+                        Create Account
+
+                    </button>
+
+                    <p id="message"></p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- DASHBOARD -->
+
+    <section id="dashboard"
+    class="section">
+
+        <div class="dashboard">
+
+            <div class="sidebar">
+
+                <h2>📘 EduSubmit AI</h2>
+
+                <button onclick="showDash('overview')">
+                    Dashboard
+                </button>
+
+                <button onclick="showDash('analytics')">
+                    Analytics
+                </button>
+
+                <button onclick="showDash('upload')">
+                    Upload
+                </button>
+
+                <button onclick="logoutUser()">
+                    Logout
+                </button>
+
+            </div>
+
+            <div class="dashboard-content">
+
+                <div id="overview"
+                class="dash-section activeDash">
+
+                    <h1>
+
+                        Welcome,
+                        <span id="userName"></span>
+
+                    </h1>
+
+                    <p id="userEmail"></p>
+
+                    <div class="cards">
+
+                        <div class="card">
+
+                            <h2>Total Assignments</h2>
+
+                            <h1>145</h1>
+
+                        </div>
+
+                        <div class="card">
+
+                            <h2>Pending Reviews</h2>
+
+                            <h1>18</h1>
+
+                        </div>
+
+                        <div class="card">
+
+                            <h2>AI Suggested Marks</h2>
+
+                            <h1>84%</h1>
+
+                        </div>
+
+                        <div class="card">
+
+                            <h2>Similarity Alerts</h2>
+
+                            <h1>7</h1>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- ANALYTICS -->
+
+                <div id="analytics"
+                class="dash-section">
+
+                    <h1>Analytics</h1>
+
+                    <div class="analytics-card">
+
+                        <h2>Plagiarism Analysis</h2>
+
+                        <div class="progress-bar">
+
+                            <div class="progress-fill"
+                            style="width:18%">
+                            </div>
+
+                        </div>
+
+                        <p>18% Similarity</p>
+
+                    </div>
+
+                </div>
+
+                <!-- UPLOAD -->
+
+                <div id="upload"
+                class="dash-section">
+
+                    <h1>Upload Assignment</h1>
+
+                    <div class="upload-box">
+
+                        <input type="file">
+
+                        <button onclick="uploadAssignment()">
+
+                            Upload Assignment
+
+                        </button>
+
+                        <p id="uploadMessage"></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
